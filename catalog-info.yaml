@@ -16,6 +16,7 @@ metadata:
     backstage.io/source-location: url:https://github.com/dl-rhdh-org/spring-app2
     backstage.io/kubernetes-id: spring-app2
     backstage.io/kubernetes-namespace: spring-demos2
+    quay.io/repository-slug: openshifttest/hello-openshift
     argocd/app-name: spring-app2
     argocd/app-namespace: openshift-gitops
     argocd/instance-name: main

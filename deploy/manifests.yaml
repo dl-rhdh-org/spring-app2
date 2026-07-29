@@ -22,6 +22,8 @@ metadata:
   namespace: spring-demos2
   labels:
     app: spring-app2
+    app.kubernetes.io/part-of: spring-app2
+    app.openshift.io/runtime: spring-boot
     backstage.io/kubernetes-id: spring-app2
 spec:
   replicas: 1
@@ -32,6 +34,8 @@ spec:
     metadata:
       labels:
         app: spring-app2
+        app.kubernetes.io/part-of: spring-app2
+        app.openshift.io/runtime: spring-boot
         backstage.io/kubernetes-id: spring-app2
     spec:
       containers:
@@ -64,6 +68,9 @@ kind: Route
 metadata:
   name: spring-app2
   namespace: spring-demos2
+  labels:
+    app: spring-app2
+    backstage.io/kubernetes-id: spring-app2
 spec:
   to:
     kind: Service

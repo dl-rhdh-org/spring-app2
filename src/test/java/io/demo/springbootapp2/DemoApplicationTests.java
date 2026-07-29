@@ -1,4 +1,4 @@
-package io.demo.springbootapp2
+package io.demo.springbootapp2;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
